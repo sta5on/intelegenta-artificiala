@@ -56,17 +56,12 @@ flowchart LR
 Проверить несколько слов:
 
 ```
-python3 dfa.py abcd abc de dd
+python3 regex_check.py abcd abc de dd stas abcd
 ```
 
 Вывод:
 
-```
-abcd: q0 -a-> P1 -b-> P2 -c-> q0 -d-> D  =>  ПРИНЯТО
-abc: q0 -a-> P1 -b-> P2 -c-> q0  =>  ОТВЕРГНУТО
-de: q0 -d-> D -e-> D  =>  ПРИНЯТО
-dd: q0 -d-> D -d-> E  =>  ОТВЕРГНУТО
-```
+![terminal1.png](terminal1.png)
 
 ## Почему это конечный автомат
 
